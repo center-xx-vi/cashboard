@@ -12,7 +12,7 @@ def create_champion_website(json_file, local_gif_name):
         print(f"Fehler in der JSON-Datei: {e}")
         return
 
-    members = data[:37]
+    members = data[:35]
     monate_namen = ["Januar", "Februar", "März", "April", "Mai", "Juni",
                     "Juli", "August", "September", "Oktober", "November", "Dezember"]
 
@@ -78,7 +78,7 @@ def create_champion_website(json_file, local_gif_name):
     <body class="mode-netto" id="main-body">
         <div class="bg-overlay">
             <header>
-                <h1 class="font-black">Team Cashboard Center XX/VI</h1>
+                <h1 class="font-black">Team Cashboard Orga XX</h1>
             </header>
             <div class="table-container">
                 <table class="font-numbers">
